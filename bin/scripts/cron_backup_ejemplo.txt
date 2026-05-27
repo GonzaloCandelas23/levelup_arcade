@@ -1,0 +1,2 @@
+# Ejemplo de tarea cron para ejecutar el backup cada día a las 02:00
+0 2 * * * /ruta/al/script/backup_levelup_arcade.sh
